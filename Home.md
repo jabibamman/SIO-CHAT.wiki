@@ -8,5 +8,5 @@ Des questions ou besoin d'aide ?
 
 
 
->Venez nous parler sur le Snowplow Discourse.
+>Venez me parler sur mon likedin [Linkedin](https://fr.linkedin.com/in/jamesabib).
 
