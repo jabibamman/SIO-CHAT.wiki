@@ -1,1 +1,1 @@
-`Home | About | Project | Setup Guide | Technical Docs | Copyright © 2012-2021 Snowplow Analytics Ltd. Documentation terms of use.`
+`Home | About | Project | [Guide d'installation](https://github.com/jabibamman/SIO-CHAT/blob/main/README.md) | Technical Docs | Copyright © 2012-2022 James ABIB. Documentation terms of use.`
