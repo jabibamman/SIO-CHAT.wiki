@@ -8,5 +8,5 @@ Des questions ou besoin d'aide ?
 
 
 
->Venez me parler sur mon [Linkedin](https://fr.linkedin.com/in/jamesabib) je répondrais à vos questions.
+>Venez me parler sur mon [Linkedin](https://fr.linkedin.com/in/jamesabib) ou [Ici](https://abib-james.fr/contact.html) je répondrais à vos questions.
 
