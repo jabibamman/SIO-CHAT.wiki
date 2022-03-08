@@ -8,5 +8,5 @@ Des questions ou besoin d'aide ?
 
 
 
->Venez me parler sur mon likedin [Linkedin](https://fr.linkedin.com/in/jamesabib).
+>Venez me parler sur mon [Linkedin](https://fr.linkedin.com/in/jamesabib) je répondrais à vos questions.
 
